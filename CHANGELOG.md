@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.0](https://github.com/GoogleCloudPlatform/terraform-google-regional-lb-http/compare/v0.12.3...v0.13.0) (2026-12-03)
+
+
+### Features
+
+* **deps:** Update Terraform Google Provider to v8 ([#95](https://github.com/GoogleCloudPlatform/terraform-google-regional-lb-http/issues/95)) ([349c517](https://github.com/GoogleCloudPlatform/terraform-google-regional-lb-http/commit/349c5170dfe49007f58ab2736050044aeb94b0ec))
+
 ## [0.12.3](https://github.com/GoogleCloudPlatform/terraform-google-regional-lb-http/compare/v0.12.2...v0.12.3) (2026-10-08)
 
 
